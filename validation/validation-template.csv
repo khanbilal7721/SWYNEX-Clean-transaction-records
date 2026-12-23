@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid record: Final_price = (quantity - returned) x unit_price; order_id unique,500 unique order_id; formula matches in all 492 rows with a price,Pass,ORD-0073: (4 - 1) x 250 = 750
+T02,Missing or empty input,"Missing/invalid values are marked, not guessed",10 invalid dates marked N/A and not_valid; 8 missing unit_price marked N/A with Final_price 0,Pass,Price N/A at CSV rows 38 89 102 215 250 358 378 429
+T03,Constraint violation,No duplicates; 4 category values; quantity > 0; returned 0 or 1; unit_cost <= unit_price where price exists,25 duplicate rows removed; 8 category values with extra space fixed; no other violations,Pass,Raw 525 rows -> final 500 rows; category rows fixed: 6 69 162 196 309 368 384 473

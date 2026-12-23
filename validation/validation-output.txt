@@ -1,0 +1,11 @@
+Raw rows: 525 | Final rows: 500 | Missing price: 8
+Total Final_price: 760,170
+PASS  T01 order_id is unique
+PASS  T01 Final_price matches formula
+PASS  T02 invalid dates are marked
+PASS  T02 missing price has Final_price 0
+PASS  T03 duplicates removed
+PASS  T03 four categories only
+PASS  T03 quantity above 0
+PASS  T03 returned is 0 or 1
+PASS  T03 cost not above price
